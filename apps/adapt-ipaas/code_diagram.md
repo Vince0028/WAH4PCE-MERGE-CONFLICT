@@ -10,6 +10,7 @@ The architectural C4 diagram mapping has been split into 6 separate documentatio
 4. [Component Diagram (Low Level) - Core Services [Package]](./code_diagrams/Component_Diagram_Low_Level_Core_Services/Component_Diagram_Low_Level_Core_Services.md)
 5. [Component Diagram (Low Level) - API Layer [Package]](./code_diagrams/Component_Diagram_Low_Level_API_Layer/Component_Diagram_Low_Level_API_Layer.md)
 6. [Component Diagram (Low Level) - UI Layer [Package]](./code_diagrams/Component_Diagram_Low_Level_UI_Layer/Component_Diagram_Low_Level_UI_Layer.md)
+7. [C4 Deployment Diagram — ADAPT iPaaS](./code_diagrams/Deployment_Diagram/Deployment_Diagram.md)
 
 > **📊 Codebase Summary:** 
 > The core ADAPT iPaaS engine contains over **3,100 lines of code** across primary files, implementing AI translations, deterministic mapping fallbacks, FHIR/HL7v2 validations, and comprehensive audit logging.
